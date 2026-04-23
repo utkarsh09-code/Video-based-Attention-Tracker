@@ -2,9 +2,9 @@
 
 A comprehensive, robust, and efficient desktop application for real-time user attentiveness detection during video playback. This system continuously monitors and quantifies a user's focus and engagement by integrating multiple non-verbal cues, including face detection, eye movement, head pose, and other relevant behavioral indicators.
 
-## 🚀 Current Status
+## Current Status
 
-✅ **System is fully functional and working!**
+**System is fully functional and working!**
 
 The system has been successfully set up and tested with the following components:
 - **Face Detection**: MediaPipe (primary), OpenCV (fallback)
@@ -13,7 +13,7 @@ The system has been successfully set up and tested with the following components
 - **Camera Access**: Working
 - **Real-time Processing**: Functional
 
-## 🎯 Key Features
+## Key Features
 
 ### Core Functionality
 - **Real-time Face Detection**: Multi-backend support with MediaPipe and OpenCV
@@ -30,7 +30,7 @@ The system has been successfully set up and tested with the following components
 - **Modular Design**: Easy to extend and customize
 - **Comprehensive Logging**: Detailed performance and error tracking
 
-## 📋 System Requirements
+## System Requirements
 
 ### Minimum Requirements
 - **Python**: 3.9+ (tested with Python 3.12)
@@ -67,10 +67,10 @@ python test_system.py
 
 You should see output indicating all components are working:
 ```
-🎉 All tests passed! System is working without dlib.
+All tests passed! System is working without dlib.
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Basic Demo
 Run the real-time attentiveness detection demo:
@@ -92,7 +92,7 @@ python main.py
 python gui.py
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 Major_Project/
@@ -170,7 +170,7 @@ attention_score = scorer.calculate_attention_score(
 )
 ```
 
-## 🔍 Troubleshooting
+## Troubleshooting
 
 ### Common Issues
 
@@ -207,7 +207,7 @@ attention_score = scorer.calculate_attention_score(
 3. Minimize background movement
 4. Use HD camera if available
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repository
 2. Create a feature branch
@@ -215,18 +215,18 @@ attention_score = scorer.calculate_attention_score(
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the LICENSE file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - **MediaPipe**: For excellent face detection and mesh capabilities
 - **OpenCV**: For computer vision foundations
 - **TensorFlow**: For deep learning support
 - **PySide6**: For modern GUI framework
 
-## 📞 Support
+## Support
 
 For issues and questions:
 1. Check the troubleshooting section
